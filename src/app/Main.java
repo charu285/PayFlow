@@ -14,6 +14,8 @@ public class Main {
         payrollSystem.addEmployee(emp2);
         System.out.println("Initial Employee Details");
         payrollSystem.displayEmployee();
+        System.out.println("\nSearching for employee with ID 2:");
+        System.out.println(payrollSystem.findEmployeeById(2));
 
     }
 }

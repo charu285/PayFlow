@@ -32,4 +32,15 @@ public class PayrollSystem {
             System.out.println(employee);
         }
     }
+
+    public Employee findEmployeeById (int id) {
+        Employee employeeToFind = null;
+        for (Employee employee : employeeList) {
+            if (employee.getId() == id) {
+                employeeToFind = employee;
+                break;
+            }
+        }
+        return employeeToFind;
+    }
 }
